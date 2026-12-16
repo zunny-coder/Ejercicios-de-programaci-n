@@ -26,7 +26,7 @@ int main()
     cout << "\nOrdenar por: 1) Apellido  2) Nota (mayor a menor)  3) Codigo: ";
     cin >> criterio;
 
-    // Insertion Sort sobre los registros (arreglos paralelos)
+
     for (int i = 1; i < n; i++)
     {
         int cod = codigo[i];

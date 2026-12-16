@@ -69,7 +69,7 @@ int main()
             }
         }
     } while (op != 0);
-    // liberar la memoria
+     
     while (cabeza != nullptr)
     {
         Nodo *tmp = cabeza;

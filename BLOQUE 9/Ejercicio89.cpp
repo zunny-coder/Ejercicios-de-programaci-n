@@ -18,7 +18,7 @@ int main()
         }
     cout << "Valor a buscar: ";
     cin >> x;
-    // se parte de la esquina superior derecha
+    
     int i = 0, j = c - 1;
     while (i < f && j >= 0)
     {

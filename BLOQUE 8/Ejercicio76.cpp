@@ -14,7 +14,6 @@ int main()
         cin >> a[i];
     }
     int t[100];
-    // se mezclan bloques de tamanio 1, 2, 4, 8... (divide y venceras de abajo hacia arriba)
     for (int ancho = 1; ancho < n; ancho *= 2)
     {
         for (int izq = 0; izq < n; izq += 2 * ancho)

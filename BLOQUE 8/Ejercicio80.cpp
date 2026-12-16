@@ -14,7 +14,7 @@ int main()
         cout << "Nota del estudiante " << i + 1 << ": ";
         cin >> notas[i];
     }
-    // Ordenar de mayor a menor (burbuja)
+    
     for (int i = 0; i < n - 1; i++)
         for (int j = 0; j < n - i - 1; j++)
             if (notas[j] < notas[j + 1])
